@@ -1,0 +1,151 @@
+.rebelIssuesDialog {
+  width: min(640px, calc(100vw - 32px));
+  max-height: calc(100vh - 32px);
+  border: 0;
+  border-radius: 8px;
+  padding: 24px;
+  box-shadow: 0 20px 48px rgba(0, 0, 0, 0.3);
+
+  &::backdrop {
+    background: rgba(20, 28, 48, 0.55);
+  }
+
+  form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  h2 {
+    margin: 0;
+    font-size: 20px;
+  }
+
+  label {
+    font-size: inherit;
+    font-weight: 600;
+    color: inherit;
+    margin-top: 6px;
+  }
+
+  input[type=text], select, textarea {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    height: auto;
+    padding: 8px;
+    border: 1px solid #cfd5df;
+    border-radius: 6px;
+    font: inherit;
+  }
+
+  fieldset {
+    border: 1px solid #e5e8ee;
+    border-radius: 6px;
+    padding: 8px 12px 12px;
+    margin: 8px 0 0;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px 16px;
+  }
+
+  .rebelIssuesCheck {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0;
+    font-weight: normal;
+
+    &[hidden] {
+      display: none;
+    }
+  }
+
+  .rebelIssuesKind {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 24px;
+    margin-top: 4px;
+  }
+
+  .rebelIssuesField {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+
+    &[hidden] {
+      display: none;
+    }
+  }
+
+  .rebelIssuesShot {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    margin-top: 8px;
+
+    p {
+      margin: 0;
+    }
+  }
+
+  .rebelIssuesPreview {
+    max-width: 240px;
+    border: 1px solid #e5e8ee;
+    border-radius: 4px;
+  }
+
+  .rebelIssuesWarning {
+    background: #fff4e0;
+    border: 1px solid #f0c674;
+    border-radius: 6px;
+    padding: 10px 12px;
+    color: #5c3d00;
+  }
+
+  .rebelIssuesActions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+  }
+}
+
+// The top bar link, drawn as a red button. As specific as the rule of the top bar that it overrides.
+#root nav ul.right.hide-on-med-and-down > li[role="menuitem"] a.rebelIssuesButton,
+#root ul.sidenav > li[role="menuitem"] a.rebelIssuesButton {
+  display: inline-flex;
+  align-items: center;
+  height: 32px;
+  line-height: 32px;
+  padding: 0 12px;
+  border-radius: 4px;
+  background: #d32f2f;
+  color: #ffffff;
+
+  .navbar-label {
+    color: #ffffff;
+  }
+
+  &:hover,
+  &:focus-visible {
+    background: #b71c1c;
+    color: #ffffff;
+  }
+
+  &:focus-visible {
+    outline: 2px solid #b71c1c;
+    outline-offset: 2px;
+  }
+
+  &.rebelIssuesOff,
+  &.rebelIssuesOff:hover {
+    background: #e0e2e6;
+    color: #5b6475;
+    cursor: not-allowed;
+
+    .navbar-label {
+      color: #5b6475;
+    }
+  }
+}
