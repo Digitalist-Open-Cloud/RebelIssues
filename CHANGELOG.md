@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Requires Matomo 6.
 - A **Report an issue** button in the top bar that opens a pre-filled GitHub issue for the plugin
   of the current page, with a screenshot to paste.
 - The button is grey and does nothing on pages of other plugins.

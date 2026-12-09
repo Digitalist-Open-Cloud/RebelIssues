@@ -1,10 +1,10 @@
 {
     "name": "RebelIssues",
     "description": "A button in the top bar that opens a pre-filled GitHub issue for the plugin you are looking at, with a screenshot to paste.",
-    "version": "5.0.0",
+    "version": "6.0.0",
     "theme": false,
     "require": {
-        "matomo": ">=5.14.1-stable,<6.0.0-b1",
+        "matomo": ">=6.0.0-b1,<7.0.0-b1",
         "php": ">=8.3.0"
     },
     "authors": [
