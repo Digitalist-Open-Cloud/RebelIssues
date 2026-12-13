@@ -1,0 +1,44 @@
+publiccodeYmlVersion: "0"
+
+name: "Rebel Issues"
+url: "https://github.com/Digitalist-Open-Cloud/RebelIssues"
+platforms:
+  - web
+categories:
+  - feedback-and-reviews-management
+  - it-development
+developmentStatus: stable
+softwareType: addon
+
+organisation:
+  uri: "https://digitalist.cloud"
+  name: Digitalist Open Cloud
+
+description:
+  en:
+    shortDescription: "A button in the top bar of Matomo that opens a pre-filled GitHub issue for the plugin you are looking at."
+    longDescription: |
+      Rebel Issues is a plugin for Matomo that adds a "Report an issue" button to the top bar.
+      It opens a new GitHub issue for the plugin whose page you are on, filled in with what
+      the developers need to know: what you did, what happened and what you expected, or a
+      wish and why. A screenshot of the page is made for you to paste into the issue.
+    features:
+      - "One button to report a bug or a wish"
+      - "The issue is filled in with versions, report and browser"
+      - "A screenshot to paste into the issue"
+      - "Shown to logged in users only"
+
+legal:
+  license: GPL-3.0-or-later
+
+maintenance:
+  type: internal
+  contacts:
+    - name: Digitalist Open Cloud
+      email: cloud@digitalist.com
+
+localisation:
+  localisationReady: true
+  availableLanguages:
+    - en
+    - sv
