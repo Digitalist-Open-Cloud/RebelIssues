@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## [6.0.0] - 2025-12-25
 
 - Requires Matomo 6.
 - A **Report an issue** button in the top bar that opens a pre-filled GitHub issue for the plugin
